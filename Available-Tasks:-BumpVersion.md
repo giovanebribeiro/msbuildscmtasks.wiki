@@ -28,9 +28,9 @@ Path to AssemblyInfo.cs file. This is the only required parameter.
 Bump Option. Each option increments the corresponding field and restart the other minor fields. Can be:
 
 * build
-* patch
+* patch (default option)
 * minor
 * major
 
 ### ShowBuild
-Flag to show build field on verison number
+Flag to show build field on verison number (Default: false)
