@@ -25,7 +25,7 @@ Path where CHANGELOG.md file is located/created. Default is: .\CHANGELOG.md
 
 ### TagStart
 
-Start git tag to get commit logs. If no one is provided, the task will get all logs, since the first one, until TagEnd value.
+Start git tag to get commit logs. If no one is provided, the last tag will be used. If the repo don't have any tag, the task will get all logs, since the first one, until HEAD.
 
 ### TagEnd
 
