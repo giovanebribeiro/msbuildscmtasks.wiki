@@ -1,4 +1,4 @@
-# Available tasks: BumpVersion
+## Overview
 
 BumpVersion is a task to update the "AssemblyVersion" property of AssemblyInfo.cs file. For Microsoft, the version number is composed by four elements, on format: MAJOR.MINOR.PATCH.BUILD. BumpVersion also supports the [semver](http://semver.org/) pattern.
 
@@ -31,6 +31,3 @@ Bump Option. Each option increments the corresponding field and restart the othe
 * patch (default option)
 * minor
 * major
-
-### ShowBuild
-Flag to show build field on verison number (Default: false)
