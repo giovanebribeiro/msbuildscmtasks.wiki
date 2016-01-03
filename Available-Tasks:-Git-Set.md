@@ -54,7 +54,7 @@ Commit changes in repository.
 
 ```xml
 <GitCommit/>
-<GitCommit Add="true" Message="Commit message" FileList=@(ListOfFilesToCommit)/>
+<GitCommit Add="true" Message="Commit message" FileList="@(ListOfFilesToCommit)"/>
 ```
 
 #### Parameters
